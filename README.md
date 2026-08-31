@@ -1,4 +1,4 @@
-# Tenable Vulnerability Management – Tutorial Lab (Completed)
+# Tenable Vulnerability Management 
 
 ## Overview
 This lab demonstrates the use of **Tenable Vulnerability Management** to perform and compare **unauthenticated** and **authenticated** vulnerability scans against a Windows 11 virtual machine hosted in Azure. The objective was to understand scan configuration, access requirements, scan results, and differences in visibility between scan types.
